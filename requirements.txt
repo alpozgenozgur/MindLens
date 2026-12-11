@@ -1,0 +1,8 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+httpx>=0.28,<1
+pydantic>=2.11,<3
+python-dotenv>=1,<2
+PyYAML>=6,<7
+langid==1.1.6
+pytest>=8,<10

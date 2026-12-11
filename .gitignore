@@ -1,0 +1,74 @@
+# Local configuration and credential files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.local.*
+secrets.json
+secrets.local.*
+.netrc
+_netrc
+.npmrc
+.pypirc
+id_rsa
+id_ed25519
+
+# Private course submission with a student identifier
+/docs/course/MindLens_Project_Proposal.pdf
+
+# Python environments, bytecode, and test caches
+.venv/
+venv/
+.virtualenv/
+virtualenv/
+.conda/
+.tox/
+.nox/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+.coverage
+coverage.xml
+coverage/
+
+# Local indexes, model weights, and runtime output
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+chroma_db/
+.vectorstore/
+.cache/
+.huggingface/
+model_cache/
+data/runtime/
+logs/
+*.log
+tmp/
+
+# Frontend dependencies and build output
+node_modules/
+.npm/
+.vite/
+dist/
+build/
+
+# Local editor and operating system files
+.idea/
+.vscode/
+.vs/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

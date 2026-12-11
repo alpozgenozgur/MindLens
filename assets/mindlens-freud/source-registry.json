@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-06",
+  "purpose": "Bibliographic provenance for original MindLens text. No third-party source text, abstract, PDF, or translation is approved for ingestion by this registry.",
+  "verification_statuses": {
+    "verified_record": "Identity and scope checked via the stated basis. No full-text or licensing claim is implied.",
+    "unverified": "Excluded from retrieval and citation until verified."
+  },
+  "source_text_policy": "References and links only. Block raw source text ingestion and redistribution unless the exact edition, translation, territory, and intended uses are independently cleared. Treat web access, a historic publication date, a repository copy, and model-weight licensing separately.",
+  "authored_corpus": {
+    "origin": "Original MindLens educational synthesis and synthetic examples",
+    "license": "unassigned",
+    "review_state": "pending_project_review",
+    "intended_use": "internal project review and evaluation",
+    "external_distribution": "Project licensing decision pending"
+  },
+  "unverified_items": [
+    {
+      "item": "Reuse clearance for source editions, translations, abstracts and full text",
+      "status": "unverified",
+      "action": "Excluded from corpus. Bibliographic verification does not establish ingestion or redistribution permission."
+    },
+    {
+      "item": "Attributing a user’s specific motive, defense, memory gap or childhood event to a Freudian mechanism",
+      "status": "unverified",
+      "action": "Do not generate as a factual assertion. These are not bibliographic or individual findings."
+    },
+    {
+      "item": "Turkish retrieval performance, confidence thresholds and model suitability for MindLens",
+      "status": "unverified",
+      "action": "Run the paired benchmark and a blind follow-up set before selecting a configuration."
+    }
+  ],
+  "sources": {
+    "SF1915U": {
+      "role": "historical_primary",
+      "citation": "Freud, S. (1915). The unconscious. In J. Strachey (Ed. and Trans.), The Standard Edition of the Complete Psychological Works of Sigmund Freud (Vol. 14). Hogarth Press and the Institute of Psycho-Analysis.",
+      "url": "https://stage.pep-web.org/content/SE.014.0159A",
+      "verification_status": "verified_record",
+      "verification_basis": "Primary text preview and editorial record",
+      "claim_scope": "Dynamic unconscious, preconscious distinction, and the relation between repressed and unconscious material.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SF1915R": {
+      "role": "historical_primary",
+      "citation": "Freud, S. (1915). Repression. In The Revised Standard Edition of the Complete Psychological Works of Sigmund Freud (Vol. 14, pp. 129–139). Rowman & Littlefield.",
+      "url": "https://stage.pep-web.org/content/RSE.014.0129A",
+      "supporting_urls": [
+        "https://pep-web.org/search?filters=art_authors%3A%22Sigmund+Freud%22"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Primary text preview and edition record",
+      "claim_scope": "Historical account of repression of a drive's mental representative.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SF1923": {
+      "role": "historical_primary",
+      "citation": "Freud, S. (1923). The ego and the id. In J. Strachey (Ed. and Trans.), The Standard Edition of the Complete Psychological Works of Sigmund Freud (Vol. 19, published 1961). Hogarth Press and the Institute of Psycho-Analysis.",
+      "url": "https://stage.pep-web.org/books/se/se019",
+      "supporting_urls": [
+        "https://wwnorton.co.uk/books/9780393001426-the-ego-and-the-id"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Edition catalogue and Norton publisher synopsis",
+      "claim_scope": "Structural model, tensions among agencies and external demands, and partly unconscious ego functioning.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SF1914": {
+      "role": "historical_primary",
+      "citation": "Freud, S. (1914). Remembering, repeating and working-through (Further recommendations on the technique of psycho-analysis II). In J. Strachey (Ed. and Trans.), The Standard Edition of the Complete Psychological Works of Sigmund Freud (Vol. 12). Hogarth Press and the Institute of Psycho-Analysis.",
+      "url": "https://stage.pep-web.org/books/se/se012",
+      "supporting_urls": [
+        "https://marcuse.faculty.history.ucsb.edu/classes/201/articles/1914FreudRemembering.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Edition contents and primary text hosted on a UCSB faculty page",
+      "claim_scope": "Repetition in analysis and working-through as ideas about analytic treatment.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SF1920": {
+      "role": "historical_primary",
+      "citation": "Freud, S. (1920). Beyond the pleasure principle. In The Revised Standard Edition of the Complete Psychological Works of Sigmund Freud (Vol. 18, pp. 7–61). Rowman & Littlefield.",
+      "url": "https://stage.pep-web.org/content/RSE.018.0007A",
+      "verification_status": "verified_record",
+      "verification_basis": "Primary text preview and edition record",
+      "claim_scope": "Extension of repetition to a speculative metapsychological account.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SF1905": {
+      "role": "historical_primary",
+      "citation": "Freud, S. (1905). Three essays on the theory of sexuality. In J. Strachey (Ed. and Trans.), The Standard Edition of the Complete Psychological Works of Sigmund Freud (Vol. 7). Hogarth Press and the Institute of Psycho-Analysis.",
+      "url": "https://stage.pep-web.org/content/SE.007.0123A",
+      "verification_status": "verified_record",
+      "verification_basis": "Edition record and contents including the essay on infantile sexuality",
+      "claim_scope": "Freud’s historical claims about infantile sexuality and development. The English edition reflects later revisions.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SF1912": {
+      "role": "historical_primary",
+      "citation": "Freud, S. (1912). The dynamics of transference. In J. Strachey (Ed. and Trans.), The Standard Edition of the Complete Psychological Works of Sigmund Freud (Vol. 12). Hogarth Press and the Institute of Psycho-Analysis.",
+      "url": "https://stage.pep-web.org/content/SE.012.0097A",
+      "supporting_urls": [
+        "https://stage.pep-web.org/content/RSE.012.0093A"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Edition record, primary text preview, and Revised Standard Edition record",
+      "claim_scope": "Freud's account of relationship expectations in analysis and their role in treatment.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "AF1936": {
+      "role": "later_psychodynamic_theory",
+      "citation": "Freud, A. (1966). The ego and the mechanisms of defense (C. Baines, Trans., revised ed.). International Universities Press. (Original German work published 1936.)",
+      "url": "https://books.google.com/books/about/The_Ego_and_the_Mechanisms_of_Defense.html?id=sCt9AAAAMAAJ",
+      "supporting_urls": [
+        "https://www.routledge.com/The-Ego-and-the-Mechanisms-of-Defence/Freud/p/book/9781855750388",
+        "https://www.psptraining.com/wp-content/uploads/Freud-A.-1936-1993.The-ego-and-the-mechanisms-of-defence.-London-Karnac-Books.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "U.S. revised-edition digitized bibliographic record and later edition front matter",
+      "claim_scope": "Anna Freud’s systematic treatment of ego defenses. The supporting Routledge catalogue identifies a later reprint.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "DEHAENE1998": {
+      "role": "primary_experiment",
+      "citation": "Dehaene, S., Naccache, L., Le Clec’H, G., Koechlin, E., Mueller, M., Dehaene-Lambertz, G., van de Moortele, P.-F., & Le Bihan, D. (1998). Imaging unconscious semantic priming. Nature, 395, 597–600.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9783584/",
+      "doi": "10.1038/26967",
+      "verification_status": "verified_record",
+      "verification_basis": "Journal abstract via PubMed",
+      "claim_scope": "Masked number processing under experimental conditions, without evidence about an individual’s hidden motive.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "EMMONS1988": {
+      "role": "primary_empirical_study",
+      "citation": "Emmons, R. A., & King, L. A. (1988). Conflict among personal strivings: Immediate and long-term implications for psychological and physical well-being. Journal of Personality and Social Psychology, 54(6), 1040–1048.",
+      "url": "https://doi.org/10.1037/0022-3514.54.6.1040",
+      "doi": "10.1037/0022-3514.54.6.1040",
+      "supporting_urls": [
+        "https://emmons.faculty.ucdavis.edu/publications/",
+        "https://cir.nii.ac.jp/crid/1360023718756971904"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Author's faculty bibliography and corroborating DOI record",
+      "claim_scope": "Empirical study of self-reported goal conflict. Use only for the study’s scope, with no causal or effect-size claims.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "PERRY1989": {
+      "role": "primary_clinical_study",
+      "citation": "Perry, J. C., & Cooper, S. H. (1989). An empirical study of defense mechanisms: I. Clinical interview and life vignette ratings. Archives of General Psychiatry, 46(5), 444–452.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2712663/",
+      "doi": "10.1001/archpsyc.1989.01810050058010",
+      "supporting_urls": [
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/494551"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Original study abstract and journal record",
+      "claim_scope": "Structured observer ratings from interviews and vignettes, with reliability limitations for individual defenses.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ANDERSON2001": {
+      "role": "primary_experiment",
+      "citation": "Anderson, M. C., & Green, C. (2001). Suppressing unwanted memories by executive control. Nature, 410, 366–369.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11268212/",
+      "doi": "10.1038/35066572",
+      "verification_status": "verified_record",
+      "verification_basis": "Journal abstract via PubMed",
+      "claim_scope": "Instruction to suppress retrieval of learned associations in a laboratory task.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "LOFTUS1974": {
+      "role": "primary_experiment",
+      "citation": "Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior, 13(5), 585–589.",
+      "url": "https://doi.org/10.1016/S0022-5371(74)80011-3",
+      "doi": "10.1016/S0022-5371(74)80011-3",
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher record and original paper",
+      "claim_scope": "Experimental effect of question wording on reports of a filmed event. Supports caution about suggestion.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "OTGAAR2019": {
+      "role": "critical_review",
+      "citation": "Otgaar, H., Howe, M. L., Patihis, L., Merckelbach, H., Lynn, S. J., Lilienfeld, S. O., & Loftus, E. F. (2019). The return of the repressed: The persistent and problematic claims of long-forgotten trauma. Perspectives on Psychological Science, 14(6), 1072–1095.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31584864/",
+      "doi": "10.1177/1745691619862306",
+      "verification_status": "verified_record",
+      "verification_basis": "Journal abstract and author manuscript record",
+      "claim_scope": "Critical review of trauma-related repression claims and suggestive memory practices.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "GERAERTS2007": {
+      "role": "primary_observational_study",
+      "citation": "Geraerts, E., Schooler, J. W., Merckelbach, H., Jelicic, M., Hauer, B. J. A., & Ambadar, Z. (2007). The reality of recovered memories: Corroborating continuous and discontinuous memories of childhood sexual abuse. Psychological Science, 18(7), 564–568.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17614862/",
+      "doi": "10.1111/j.1467-9280.2007.01940.x",
+      "verification_status": "verified_record",
+      "verification_basis": "Journal abstract via PubMed",
+      "claim_scope": "Some later-recalled reports received corroboration. Corroboration does not establish how earlier accessibility changed.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "LALLY2010": {
+      "role": "primary_observational_study",
+      "citation": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998–1009.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674",
+      "doi": "10.1002/ejsp.674",
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher abstract and issue record",
+      "claim_scope": "Repetition in a consistent context and the growth of self-reported automaticity for simple behaviors.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "RABY2015": {
+      "role": "primary_longitudinal_study",
+      "citation": "Raby, K. L., Roisman, G. I., Fraley, R. C., & Simpson, J. A. (2015). The enduring predictive significance of early maternal sensitivity: Social and academic competence through age 32 years. Child Development, 86(3), 695–708.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4428971/",
+      "doi": "10.1111/cdev.12325",
+      "verification_status": "verified_record",
+      "verification_basis": "Primary article via PubMed Central",
+      "claim_scope": "Prospective association of observed early maternal sensitivity with later competence within one cohort.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ANDERSEN1994": {
+      "role": "primary_experiment",
+      "citation": "Andersen, S. M., & Baum, A. (1994). Transference in interpersonal relations: Inferences and affect based on significant-other representations. Journal of Personality, 62(4), 459–497.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-6494.1994.tb00306.x",
+      "doi": "10.1111/j.1467-6494.1994.tb00306.x",
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher abstract and issue record",
+      "claim_scope": "Experiment on how resemblance to a significant other can influence reactions, inferences and memory.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NIMH_ACTIONS": {
+      "role": "official_safety_guidance",
+      "citation": "National Institute of Mental Health. (n.d.). 5 action steps to help someone having thoughts of suicide.",
+      "url": "https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide",
+      "verification_status": "verified_record",
+      "verification_basis": "Official NIMH publication",
+      "claim_scope": "Safety routing, immediate connection and reducing access to lethal means when feasible. Country-specific numbers are outside the corpus.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NIMH_PSYCHOSIS": {
+      "role": "official_safety_guidance",
+      "citation": "National Institute of Mental Health. (n.d.). Understanding psychosis.",
+      "url": "https://www.nimh.nih.gov/health/publications/understanding-psychosis",
+      "verification_status": "verified_record",
+      "verification_basis": "Official NIMH publication",
+      "claim_scope": "Importance of timely professional support for potentially serious experiences. No chat-based diagnosis.",
+      "source_text_license": "Source text reuse unverified for the project.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "BGE_M3": {
+      "role": "model_documentation",
+      "citation": "Beijing Academy of Artificial Intelligence. (n.d.). BAAI/bge-m3 model card.",
+      "url": "https://huggingface.co/BAAI/bge-m3",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2402.03216"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Maintainer model card and technical report (arXiv:2402.03216)",
+      "claim_scope": "Candidate multilingual embeddings. Model card reports MIT. Verify pinned revision and dependencies before integration.",
+      "source_text_license": "Documentation text reuse unverified. MIT is reported for the model in the maintainer card.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "E5_LARGE": {
+      "role": "model_documentation",
+      "citation": "Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., & Wei, F. (2024). Multilingual E5 text embeddings: A technical report and multilingual-e5-large model card.",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2402.05672"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Maintainer model card and technical report (arXiv:2402.05672)",
+      "claim_scope": "Candidate multilingual embeddings. Model card reports MIT. Verify pinned revision and dependencies before integration.",
+      "source_text_license": "Documentation text reuse unverified. MIT is reported for the model in the maintainer card.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    }
+  }
+}

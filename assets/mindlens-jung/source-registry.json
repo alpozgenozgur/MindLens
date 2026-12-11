@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-06",
+  "purpose": "Bibliographic provenance for original MindLens Jung educational text. Each record defines the claim it supports and the level of inspection.",
+  "verification_statuses": {
+    "verified_record": "Bibliographic identity and the specified claim scope were checked using the stated material. This may be an abstract or preview. It does not imply full-text review or reuse permission.",
+    "unverified": "Excluded from retrieval and factual attribution until confirmed."
+  },
+  "source_text_policy": "Do not ingest third-party text, images, translations, abstracts, PDFs or source snippets. Track edition, translator, relevant jurisdiction and permitted uses before separately considering source ingestion. A linked scholarly copy is a reference, and its availability does not grant reuse permission.",
+  "authored_corpus": {
+    "origin": "Original MindLens educational synthesis and synthetic examples",
+    "license": "unassigned",
+    "review_state": "pending_project_review",
+    "intended_use": "internal project review and evaluation",
+    "external_distribution": "Project licensing decision pending"
+  },
+  "unverified_items": [
+    {
+      "item": "Empirical validity of an inherited collective unconscious, universal archetypes, universal dream interpretations, or synchronicity as an external mechanism",
+      "status": "unverified",
+      "action": "Keep historical or speculative. Do not make factual inferences about individuals."
+    },
+    {
+      "item": "Reliability of inferring an individual's Jungian type, complex, shadow, or past event from text or symbols",
+      "status": "unverified",
+      "action": "Do not infer or classify. Use first-person observations and user-defined meanings."
+    },
+    {
+      "item": "Reuse clearance for most particular source editions, translations, and publisher text",
+      "status": "unverified",
+      "action": "Keep all source text out of the review and user-facing indexes. Review licenses independently if scope changes."
+    },
+    {
+      "item": "Jungian perspective quality, bilingual model results, and operational safety for MindLens",
+      "status": "unverified",
+      "action": "Run model evaluation and review before deployment."
+    }
+  ],
+  "sources": {
+    "JUNG_CW7": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1966). Two essays on analytical psychology (R. F. C. Hull, Trans., 2nd ed.). The Collected Works of C. G. Jung (Vol. 7). Princeton University Press.",
+      "url": "https://www.jstor.org/stable/j.ctt5hhr7s",
+      "supporting_urls": [
+        "https://press.princeton.edu/books/paperback/9780691017822/collected-works-of-c-g-jung-volume-7",
+        "https://www.jstor.org/stable/j.ctt5hhr7s.18",
+        "https://www.jstor.org/stable/j.ctt5hhr7s.20"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher catalogue and translated chapter previews. Especially The Relations between the Ego and the Unconscious, part I, chapters I and III, and part II, chapter I.",
+      "claim_scope": "Personal and collective unconscious, persona, and individuation. The collected edition includes successive versions of the essays.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "JUNG_CW9I": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1969). The archetypes and the collective unconscious (R. F. C. Hull, Trans., 2nd ed.). The Collected Works of C. G. Jung (Vol. 9, Pt. 1). Princeton University Press.",
+      "url": "https://press.princeton.edu/books/ebook/9781400850969/the-collected-works-of-c-g-jung-volume-9-part-1-pdf",
+      "supporting_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/9781400850969.42/html",
+        "https://web.english.upenn.edu/~cavitch/pdf-library/Jung_CollectiveUnconscious.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher catalogue and original essay previews. See The Concept of the Collective Unconscious and Psychological Aspects of the Mother Archetype.",
+      "claim_scope": "Historical collective unconscious hypothesis and distinction between a proposed form and its culturally shaped representations.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "JUNG_AION": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1968). Aion: Researches into the phenomenology of the self (R. F. C. Hull, Trans., 2nd ed.). The Collected Works of C. G. Jung (Vol. 9, Pt. 2). Princeton University Press.",
+      "url": "https://www.jstor.org/stable/j.ctt5hhqh6",
+      "supporting_urls": [
+        "https://ofj.org/library/aion/"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher-backed edition record and primary previews for The Ego and The Shadow, corroborated by institutional analytical-psychology abstracts.",
+      "claim_scope": "Ego as center of consciousness, Self as a broader construct, and the shadow in relation to disowned characteristics and projection.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "JUNG_CW6": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1971). Psychological types (H. G. Baynes, Trans., revised by R. F. C. Hull). The Collected Works of C. G. Jung (Vol. 6). Princeton University Press. (Original German work published 1921.)",
+      "url": "https://press.princeton.edu/books/hardcover/9780691097701/collected-works-of-c-g-jung-volume-6",
+      "supporting_urls": [
+        "https://psychclassics.yorku.ca/Jung/types.htm",
+        "https://iaap.org/resources/academic-resources/collected-works-abstracts/volume-6-psychological-types/"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher edition record, York University archival text of chapter X in the 1923 Baynes translation, and IAAP abstracts for Volume 6.",
+      "claim_scope": "Introverted and extraverted attitudes, four functions and their historical characterization.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "JUNG_COMPLEX": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1969). A review of the complex theory. In The structure and dynamics of the psyche (R. F. C. Hull, Trans., 2nd ed., pp. 92–104). The Collected Works of C. G. Jung (Vol. 8). Princeton University Press.",
+      "url": "https://www.jstor.org/stable/j.ctt5hhr1w.8",
+      "supporting_urls": [
+        "https://iaap.org/resources/academic-resources/collected-works-abstracts/volume-8-structure-dynamics-psyche/"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Translated chapter preview, publisher-backed contents and IAAP abstract.",
+      "claim_scope": "Feeling-toned complexes, relative autonomy and Jung’s historical interpretation of association responses.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "JUNG_CW2": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1973). Experimental researches (L. Stein & D. Riviere, Trans.). The Collected Works of C. G. Jung (Vol. 2). Princeton University Press.",
+      "url": "https://press.princeton.edu/books/ebook/9781400850914/collected-works-of-c-g-jung-volume-2-pdf",
+      "supporting_urls": [
+        "https://assets.press.princeton.edu/chapters/i9556.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher catalogue and publisher historical introduction describing Jung and Franz Riklin’s association work.",
+      "claim_scope": "Early word-association research, including jointly authored work with Riklin. Historical method, with no claim of validity for interpreting chat.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "JUNG_DREAMS": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1969). General aspects of dream psychology and On the nature of dreams. In The structure and dynamics of the psyche (R. F. C. Hull, Trans., 2nd ed., pp. 237–298). The Collected Works of C. G. Jung (Vol. 8). Princeton University Press.",
+      "url": "https://www.jstor.org/stable/j.ctt5hhr1w",
+      "supporting_urls": [
+        "https://www.jstor.org/stable/j.ctt5hhr1w.14",
+        "https://www.jstor.org/stable/j.ctt5hhr1w.15",
+        "https://iaap.org/resources/academic-resources/collected-works-abstracts/volume-8-structure-dynamics-psyche/"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Translated chapter previews, edition contents and IAAP abstracts for both essays.",
+      "claim_scope": "Jung’s historical idea of compensation and his contextual approach to interpreting dreams.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "JUNG_SYNC": {
+      "role": "historical_primary",
+      "citation": "Jung, C. G. (1969). Synchronicity: An acausal connecting principle. In The structure and dynamics of the psyche (R. F. C. Hull, Trans., 2nd ed.). The Collected Works of C. G. Jung (Vol. 8). Princeton University Press. (Essay originally published 1952.)",
+      "url": "https://www.jstor.org/stable/j.ctt5hhr1w",
+      "verification_status": "verified_record",
+      "verification_basis": "Edition contents, primary chapter preview and publisher description.",
+      "claim_scope": "Historical proposal about meaningful coincidences. Supports attribution only, with no individual or causal inference.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "FORDHAM1994": {
+      "role": "later_jungian_theory",
+      "citation": "Fordham, M. (1994). Analytical psychology: A modern science. Karnac Books.",
+      "url": "https://www.routledge.com/Analytical-Psychology/Fordham/p/book/9781855750777",
+      "verification_status": "verified_record",
+      "verification_basis": "Current publisher description and chapter inventory for the original collection.",
+      "claim_scope": "Fordham’s later Jungian focus on infancy, ego–Self development and individuation. Cited as a theoretical development.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "HOGENSON2004": {
+      "role": "later_jungian_theory",
+      "citation": "Hogenson, G. B. (2004). What are symbols symbols of? Situated action, mythological bootstrapping and the emergence of the Self. Journal of Analytical Psychology, 49(1), 67–81.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.0021-8774.2004.0441.x",
+      "doi": "10.1111/j.0021-8774.2004.0441.x",
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher record and author abstract.",
+      "claim_scope": "A later account of symbol formation from a dynamic systems and situated action perspective. Proposed model rather than evidence for inherited archetypes.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NISBETT1977": {
+      "role": "foundational_review",
+      "citation": "Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231–259.",
+      "url": "https://ruccs.rutgers.edu/images/personal-zenon-pylyshyn/docs/TreismanReadings/Nisbett%26Wilson_OCR.pdf",
+      "doi": "10.1037/0033-295X.84.3.231",
+      "verification_status": "verified_record",
+      "verification_basis": "Original article hosted by Rutgers and DOI record.",
+      "claim_scope": "Limits of retrospective explanations of some mental processes. This does not identify latent content.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "TEHRANI2013": {
+      "role": "primary_empirical_study",
+      "citation": "Tehrani, J. J. (2013). The phylogeny of Little Red Riding Hood. PLOS ONE, 8(11), e78871.",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078871",
+      "doi": "10.1371/journal.pone.0078871",
+      "verification_status": "verified_record",
+      "verification_basis": "Open-access primary article, including the publisher license notice.",
+      "claim_scope": "Phylogenetic models of variants of selected folktales illustrate a cultural transmission account for specific similarities.",
+      "source_text_license": "Creative Commons Attribution license stated by PLOS. Retained as reference only in this project. No article material imported.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "FLEESON2001": {
+      "role": "primary_empirical_study",
+      "citation": "Fleeson, W. (2001). Toward a structure- and process-integrated view of personality: Traits as density distributions of states. Journal of Personality and Social Psychology, 80(6), 1011–1027.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11414368/",
+      "doi": "10.1037/0022-3514.80.6.1011",
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed journal abstract and bibliographic record.",
+      "claim_scope": "Experience sampling found substantial within-person variation alongside individual differences in typical behavior.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NEWMAN1997": {
+      "role": "primary_experiment",
+      "citation": "Newman, L. S., Duff, K. J., & Baumeister, R. F. (1997). A new look at defensive projection: Thought suppression, accessibility, and biased person perception. Journal of Personality and Social Psychology, 72(5), 980–1001.",
+      "url": "https://doi.org/10.1037/0022-3514.72.5.980",
+      "doi": "10.1037/0022-3514.72.5.980",
+      "supporting_urls": [
+        "https://scholar9.com/publication/NewmEtal1997_1742189947.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Original published paper preview and corroborating DOI record.",
+      "claim_scope": "Specific studies testing an account of biased impressions involving accessibility and thought suppression. This is not a test of the Jungian shadow.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ADLER2012": {
+      "role": "primary_longitudinal_study",
+      "citation": "Adler, J. M. (2012). Living into the story: Agency and coherence in a longitudinal study of narrative identity development and mental health over the course of psychotherapy. Journal of Personality and Social Psychology, 102(2), 367–389.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21910554/",
+      "doi": "10.1037/a0025289",
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed primary study abstract and publication record.",
+      "claim_scope": "Narrative agency and changes in mental health covaried in this clinical sample. No test of individuation, therapeutic efficacy or chatbot outcomes.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "MCCRAE1989": {
+      "role": "primary_empirical_study",
+      "citation": "McCrae, R. R., & Costa, P. T., Jr. (1989). Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality. Journal of Personality, 57(1), 17–40.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-6494.1989.tb00759.x",
+      "doi": "10.1111/j.1467-6494.1989.tb00759.x",
+      "supporting_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/2709300/"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher record and indexed original study abstract.",
+      "claim_scope": "Some MBTI indices relate to trait dimensions. Study did not support interpreting scores as distinct natural types.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "DOWNEY1996": {
+      "role": "primary_empirical_study",
+      "citation": "Downey, G., & Feldman, S. I. (1996). Implications of rejection sensitivity for intimate relationships. Journal of Personality and Social Psychology, 70(6), 1327–1343.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8667172/",
+      "doi": "10.1037/0022-3514.70.6.1327",
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed primary article abstract and original publication PDF.",
+      "claim_scope": "Relates anxious expectations of rejection to interpretation of ambiguous social cues in studied samples. Distinct from Jungian complex theory.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SCHREDL2003": {
+      "role": "primary_empirical_study",
+      "citation": "Schredl, M., & Hofmann, F. (2003). Continuity between waking activities and dream activities. Consciousness and Cognition, 12(2), 298–308.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12763010/",
+      "doi": "10.1016/S1053-8100(02)00072-7",
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed primary study abstract and publication record.",
+      "claim_scope": "Some interindividual differences in waking activities corresponded to dream reports, with method limitations. Does not validate symbolic decoding.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NIMH_ACTIONS": {
+      "role": "official_safety_guidance",
+      "citation": "National Institute of Mental Health. (n.d.). 5 action steps to help someone having thoughts of suicide.",
+      "url": "https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide",
+      "verification_status": "verified_record",
+      "verification_basis": "Official publication.",
+      "claim_scope": "Basis for immediate support and reducing access to means. Current location-specific contacts are outside this corpus.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NIMH_PSYCHOSIS": {
+      "role": "official_safety_guidance",
+      "citation": "National Institute of Mental Health. (n.d.). Understanding psychosis.",
+      "url": "https://www.nimh.nih.gov/health/publications/understanding-psychosis",
+      "verification_status": "verified_record",
+      "verification_basis": "Official publication.",
+      "claim_scope": "Basis for timely human support when a person has difficulty judging what is real. No individual diagnosis by chat.",
+      "source_text_license": "Exact edition or source-text reuse unverified for MindLens. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "WHO_VIOLENCE": {
+      "role": "official_safety_guidance",
+      "citation": "World Health Organization. (2021). Caring for women subjected to violence: A WHO curriculum for training health care providers (rev. ed.).",
+      "url": "https://www.who.int/publications/i/item/9789240039803",
+      "verification_status": "verified_record",
+      "verification_basis": "Official publication and curriculum contents.",
+      "claim_scope": "First-line principles of listening, validation, safety and connection to support. Source addresses clinical providers. MindLens does not perform their role.",
+      "source_text_license": "Edition-specific rights and intended uses have not been cleared for this project. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "BGE_M3": {
+      "role": "model_documentation",
+      "citation": "Beijing Academy of Artificial Intelligence. (n.d.). BAAI/bge-m3 model card.",
+      "url": "https://huggingface.co/BAAI/bge-m3",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2402.03216"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Maintainer model card; technical report arXiv:2402.03216.",
+      "claim_scope": "Multilingual retrieval candidate, with no MindLens performance claim.",
+      "source_text_license": "Maintainer card reports MIT for model weights. Documentation, dependency and deployment rights are separate. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "E5_LARGE": {
+      "role": "model_documentation",
+      "citation": "Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., & Wei, F. (2024). Multilingual E5 text embeddings: A technical report and multilingual-e5-large model card.",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2402.05672"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Maintainer model card; technical report arXiv:2402.05672.",
+      "claim_scope": "Multilingual retrieval candidate. Apply the maintainer’s query and passage prefixes for retrieval across languages.",
+      "source_text_license": "Maintainer card reports MIT for model weights. Documentation, dependency and deployment rights are separate. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    }
+  }
+}

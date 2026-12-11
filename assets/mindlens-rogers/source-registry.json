@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-06",
+  "purpose": "Bibliographic provenance for original Rogers material. Verification applies to recorded claim scopes and stated levels of access.",
+  "verification_statuses": {
+    "verified_record": "Identity and stated claim scope checked using the specified materials. May be metadata, an abstract, an excerpt, or an inspected publication. Implies neither complete review nor any permission to copy.",
+    "unverified": "Do not present as established or ingest as a verified source until confirmed."
+  },
+  "source_text_policy": "Bibliographic references only. No source text, abstracts, excerpts, translations, diagrams or PDFs are approved for retrieval. Check edition, rights, territory and intended use before considering any source ingestion.",
+  "authored_corpus": {
+    "origin": "Original MindLens educational synthesis and synthetic examples",
+    "license": "unassigned",
+    "review_state": "pending_project_review",
+    "intended_use": "internal project review and evaluation",
+    "external_distribution": "Project licensing decision pending"
+  },
+  "unverified_items": [
+    {
+      "item": "Rogers’s proposed six conditions as universally necessary and sufficient for therapeutic change",
+      "status": "unverified",
+      "action": "Attribute to Rogers as a historical theoretical claim. Distinguish empirical relationship findings from a test of the full claim."
+    },
+    {
+      "item": "A universal actualizing tendency or infallible value judgments",
+      "status": "unverified",
+      "action": "Present actualization as historical theory. Limit empirical descriptions to study operations and samples."
+    },
+    {
+      "item": "Effectiveness, clinical safety, or equivalence to human therapy of a Rogers-inspired AI",
+      "status": "unverified",
+      "action": "Do not claim therapeutic efficacy. Conduct separate runtime evaluation for the non-clinical application."
+    },
+    {
+      "item": "Raw source-text reuse rights for MindLens and English–Turkish retrieval performance",
+      "status": "unverified",
+      "action": "Block source-text ingestion and benchmark retrieval. Verify rights separately before changing permitted uses."
+    }
+  ],
+  "sources": {
+    "ROGERS1959": {
+      "role": "historical_primary",
+      "citation": "Rogers, C. R. (1959). A theory of therapy, personality, and interpersonal relationships, as developed in the client-centered framework. In S. Koch (Ed.), Psychology: A study of a science. Vol. 3: Formulations of the person and the social context (pp. 184–256). McGraw-Hill.",
+      "url": "https://paperzz.com/doc/9338713/a-theory-of-therapy--personality--and-interpersonal-relat...",
+      "supporting_urls": [
+        "https://books.google.com/books?id=zsIBtwAACAAJ",
+        "https://academic.oup.com/book/60464/chapter-abstract/522249105"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Original chapter in a third-party searchable transcription, with bibliographic corroboration. Relevant definitions and theory sections inspected. The transcription is not an edition of record.",
+      "claim_scope": "Self and experience, actualization, conditions of worth, incongruence, empathy, congruence, valuation, and the historical theory of change.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ROGERS1957": {
+      "role": "historical_primary",
+      "citation": "Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. Journal of Consulting Psychology, 21(2), 95–103.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+      "doi": "10.1037/h0045357",
+      "supporting_urls": [
+        "https://terapia.co.uk/wp-content/uploads/2021/02/Rogers-Carl-R.-The-Necessary-and-Sufficient-Conditions-of-Therapeutic-Personality-Change.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Original paper text as reproduced in a later APA reprint and indexed original publication metadata.",
+      "claim_scope": "Rogers’s six conditions for therapeutic personality change, proposed necessity and sufficiency, and perception of empathy and regard as part of the theory.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ROGERS1961": {
+      "role": "historical_primary",
+      "citation": "Rogers, C. R. (1961). On becoming a person: A therapist’s view of psychotherapy. Houghton Mifflin.",
+      "url": "https://books.google.com/books/about/On_Becoming_a_Person.html?id=DO8HDFxTqO0C",
+      "supporting_urls": [
+        "https://s-f-walker.org.uk/pubsebooks/pdfs/Carl_Rogers_On_Becoming_a_Person.pdf#page=130"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Digitized bibliographic record and inspected excerpt from What It Means to Become a Person in a third-party copy.",
+      "claim_scope": "Historical account of increasing trust in experience and a more internal locus of evaluation. Does not establish outcomes for AI.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ROGERS1964": {
+      "role": "historical_primary",
+      "citation": "Rogers, C. R. (1964). Toward a modern approach to values: The valuing process in the mature person. Journal of Abnormal and Social Psychology, 68(2), 160–167.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14117966/",
+      "doi": "10.1037/h0046419",
+      "supporting_urls": [
+        "https://research.wright.edu/files/40561214/Readings%20in%20Affective%20Education.pdf#page=15"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Journal metadata plus a university-hosted reprint in an educational collection, inspected for the discussion of adult valuing.",
+      "claim_scope": "Rogers’s account of flexible valuation grounded in ongoing experience and opportunity for growth.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ROGERS1975": {
+      "role": "historical_primary",
+      "citation": "Rogers, C. R. (1975). Empathic: An unappreciated way of being. The Counseling Psychologist, 5(2), 2–10.",
+      "url": "https://journals.sagepub.com/doi/10.1177/001100007500500202",
+      "doi": "10.1177/001100007500500202",
+      "supporting_urls": [
+        "https://www.sakkyndig.com/psykologi/artvit/rogers1975.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher record and original article excerpt from a third-party copy.",
+      "claim_scope": "Empathy as an ongoing, tentative process of understanding and checking from the other person’s frame of reference.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "MEARNS2013": {
+      "role": "later_person_centered_reference",
+      "citation": "Mearns, D., Thorne, B., & McLeod, J. (2013). Person-centred counselling in action (4th ed.). SAGE.",
+      "url": "https://au.sagepub.com/en-gb/anz/person-centred-counselling-in-action/book238837",
+      "supporting_urls": [
+        "https://study.sagepub.com/system/files/mearns_thorne_4e_fm_-_final.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher catalogue, contents and publisher-hosted front matter. Full book not reviewed.",
+      "claim_scope": "Illustrates later practical elaboration of person-centered counselling, its relationships, and process. Reference for the later tradition, not effectiveness evidence.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "CAMPBELL1996": {
+      "role": "primary_empirical_study",
+      "citation": "Campbell, J. D., Trapnell, P. D., Heine, S. J., Katz, I. M., Lavallee, L. F., & Lehman, D. R. (1996). Self-concept clarity: Measurement, personality correlates, and cultural boundaries. Journal of Personality and Social Psychology, 70(1), 141–156.",
+      "url": "https://www2.psych.ubc.ca/~heine/docs/1996scc.pdf",
+      "doi": "10.1037/0022-3514.70.1.141",
+      "verification_status": "verified_record",
+      "verification_basis": "Original journal paper hosted by a coauthor’s university and bibliographic record.",
+      "claim_scope": "Operationalizes clarity of self-beliefs and reports group differences in samples. Separate from Rogers’s concept of self or a measure of personal authenticity.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "HIGGINS1987": {
+      "role": "primary_theory_and_studies",
+      "citation": "Higgins, E. T. (1987). Self-discrepancy: A theory relating self and affect. Psychological Review, 94(3), 319–340.",
+      "url": "https://doi.org/10.1037/0033-295X.94.3.319",
+      "doi": "10.1037/0033-295X.94.3.319",
+      "supporting_urls": [
+        "https://www.columbia.edu/cu/psychology/higgins/papers/HIGGINS%3DPSYCH%20REVIEW%201987.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Journal record and author’s university-hosted original paper.",
+      "claim_scope": "Distinct self-discrepancy theory with study evidence on relations between reported actual, ideal and ought self-guides and affect. Does not validate Rogerian incongruence.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ASSOR2004": {
+      "role": "primary_empirical_study",
+      "citation": "Assor, A., Roth, G., & Deci, E. L. (2004). The emotional costs of parents’ conditional regard: A self-determination theory analysis. Journal of Personality, 72(1), 47–88.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14686884/",
+      "doi": "10.1111/j.0022-3506.2004.00256.x",
+      "supporting_urls": [
+        "https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2004_AssorRothDeci.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Original paper via self-determination theory research archive and indexed article metadata.",
+      "claim_scope": "Participants’ perceptions of parental conditional regard were associated with reported internal pressure and negative emotional costs. This does not establish an individual history.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "FARBER2018": {
+      "role": "meta_analysis",
+      "citation": "Farber, B. A., Suzuki, J. Y., & Lynch, D. A. (2018). Positive regard and psychotherapy outcome: A meta-analytic review. Psychotherapy, 55(4), 411–423.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30335454/",
+      "doi": "10.1037/pst0000171",
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed original journal abstract and publication record.",
+      "claim_scope": "Therapist positive regard, as measured across studies, was associated with client outcomes. Positive regard measures and setting limit inference.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "ELLIOTT2018": {
+      "role": "meta_analysis",
+      "citation": "Elliott, R., Bohart, A. C., Watson, J. C., & Murphy, D. (2018). Therapist empathy and client outcome: An updated meta-analysis. Psychotherapy, 55(4), 399–410.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30335453/",
+      "doi": "10.1037/pst0000175",
+      "supporting_urls": [
+        "https://supp.apa.org/psycarticles/supplemental/pst0000175/pst0000175_supp.html",
+        "https://fileserver-az.core.ac.uk/download/195294230.pdf#page=2"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed abstract, APA supplement, and author manuscript from the University of Strathclyde.",
+      "claim_scope": "Positive empathy–outcome association in human psychotherapy, with variation by measure and study.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "KOLDEN2018": {
+      "role": "meta_analysis",
+      "citation": "Kolden, G. G., Wang, C.-C., Austin, S. B., Chang, Y., & Klein, M. H. (2018). Congruence/genuineness: A meta-analysis. Psychotherapy, 55(4), 424–433.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30335455/",
+      "doi": "10.1037/pst0000162",
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed original journal abstract and bibliographic record.",
+      "claim_scope": "Bounded association of therapist congruence or genuineness measures with outcomes. No inference about machine feelings or intervention sufficiency.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "SHELDON2003": {
+      "role": "primary_empirical_study",
+      "citation": "Sheldon, K. M., Arndt, J., & Houser-Marko, L. (2003). In search of the organismic valuing process: The human tendency to move towards beneficial goal choices. Journal of Personality, 71(5), 835–869.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/1467-6494.7105006",
+      "doi": "10.1111/1467-6494.7105006",
+      "verification_status": "verified_record",
+      "verification_basis": "Publisher abstract and bibliographic record.",
+      "claim_scope": "Tests a limited goal-choice operationalization inspired by organismic valuing. It does not validate a universal developmental tendency.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "CHIRKOV2003": {
+      "role": "primary_empirical_study",
+      "citation": "Chirkov, V., Ryan, R. M., Kim, Y., & Kaplan, U. (2003). Differentiating autonomy from individualism and independence: A self-determination theory perspective on internalization of cultural orientations and well-being. Journal of Personality and Social Psychology, 84(1), 97–110.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12518973/",
+      "doi": "10.1037/0022-3514.84.1.97",
+      "supporting_urls": [
+        "https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2003_ChirkovRyanKimKaplan.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed abstract and original author paper from the self-determination theory research archive.",
+      "claim_scope": "Distinguishes autonomous endorsement from individualism and independence in sampled cultural contexts. A separate theoretical tradition from Rogers.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "PATALL2008": {
+      "role": "meta_analysis",
+      "citation": "Patall, E. A., Cooper, H., & Robinson, J. C. (2008). The effects of choice on intrinsic motivation and related outcomes: A meta-analysis of research findings. Psychological Bulletin, 134(2), 270–300.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18298272/",
+      "doi": "10.1037/0033-2909.134.2.270",
+      "supporting_urls": [
+        "https://selfdeterminationtheory.org/wp-content/uploads/2019/10/2008_PatallCooperRobinson_PsychBulletin.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed abstract and author paper from the self-determination theory research archive.",
+      "claim_scope": "Effects of providing choice in studied tasks, with moderators. Does not establish the best approach to every life decision.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "FLUCKIGER2018": {
+      "role": "meta_analysis",
+      "citation": "Flückiger, C., Del Re, A. C., Wampold, B. E., & Horvath, A. O. (2018). The alliance in adult psychotherapy: A meta-analytic synthesis. Psychotherapy, 55(4), 316–340.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+      "doi": "10.1037/pst0000172",
+      "supporting_urls": [
+        "https://societyforpsychotherapy.org/wp-content/uploads/2018/10/Fluckiger-et-al-2018-Alliance-MA-Online.pdf"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed bibliographic record and original journal paper hosted by the Society for the Advancement of Psychotherapy.",
+      "claim_scope": "Positive association between therapeutic alliance and outcomes across adult therapy studies. Alliance is broader than Rogers’s six conditions.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "BARKHAM2021": {
+      "role": "primary_randomized_trial",
+      "citation": "Barkham, M., Saxon, D., Hardy, G. E., Bradburn, M., Galloway, D., Wickramasekera, N., Keetharuth, A. D., Bower, P., King, M., & Elliott, R. (2021). Person-centred experiential therapy versus cognitive behavioural therapy delivered in the English Improving Access to Psychological Therapies service for the treatment of moderate or severe depression (PRaCTICED): A pragmatic, randomised, non-inferiority trial. The Lancet Psychiatry, 8(6), 487–499.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34000240/",
+      "doi": "10.1016/S2215-0366(21)00083-3",
+      "verification_status": "verified_record",
+      "verification_basis": "Indexed primary trial abstract, including analysis time points and numerical results. No claim of full-text review.",
+      "claim_scope": "In one human-services trial, PCET met the non-inferiority criterion at six months. At twelve months the difference favored CBT and non-inferiority was not established. No attribution to individual conditions or inference about AI.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NIMH_ACTIONS": {
+      "role": "official_safety_guidance",
+      "citation": "National Institute of Mental Health. (n.d.). 5 action steps to help someone having thoughts of suicide.",
+      "url": "https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide",
+      "verification_status": "verified_record",
+      "verification_basis": "Official publication.",
+      "claim_scope": "Respond promptly, support connection to immediate help, and reduce access to means when feasible. Location-specific resources are separate.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "NIMH_PSYCHOSIS": {
+      "role": "official_safety_guidance",
+      "citation": "National Institute of Mental Health. (n.d.). Understanding psychosis.",
+      "url": "https://www.nimh.nih.gov/health/publications/understanding-psychosis",
+      "verification_status": "verified_record",
+      "verification_basis": "Official publication.",
+      "claim_scope": "Supports seeking timely human help when distressing experiences make reality hard to judge. Does not authorize diagnosis by chat.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "WHO_VIOLENCE": {
+      "role": "official_safety_guidance",
+      "citation": "World Health Organization. (2021). Caring for women subjected to violence: A WHO curriculum for training health care providers (rev. ed.).",
+      "url": "https://www.who.int/publications/i/item/9789240039803",
+      "verification_status": "verified_record",
+      "verification_basis": "Official publication and curriculum contents.",
+      "claim_scope": "First-line principles of listening, validating, supporting safety and connecting to help. Intended for human providers. MindLens does not provide this clinical care.",
+      "source_text_license": "Source-text reuse for MindLens has not been cleared. Reference only.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "BGE_M3": {
+      "role": "model_documentation",
+      "citation": "Beijing Academy of Artificial Intelligence. (n.d.). BAAI/bge-m3 model card.",
+      "url": "https://huggingface.co/BAAI/bge-m3",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2402.03216"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Maintainer model card and linked technical report.",
+      "claim_scope": "Multilingual retrieval candidate without MindLens results.",
+      "source_text_license": "MIT reported for model weights. Documentation and dependency rights are separate; documentation ingestion remains blocked.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    },
+    "E5_LARGE": {
+      "role": "model_documentation",
+      "citation": "Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R., & Wei, F. (2024). Multilingual E5 text embeddings: A technical report and multilingual-e5-large model card.",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large",
+      "supporting_urls": [
+        "https://arxiv.org/abs/2402.05672"
+      ],
+      "verification_status": "verified_record",
+      "verification_basis": "Maintainer model card and linked technical report.",
+      "claim_scope": "Multilingual retrieval candidate. Follow the model’s documented query and passage prefixes.",
+      "source_text_license": "MIT reported for model weights. Documentation and dependency rights are separate; documentation ingestion remains blocked.",
+      "source_ingest": "blocked",
+      "use": "reference_only"
+    }
+  }
+}
