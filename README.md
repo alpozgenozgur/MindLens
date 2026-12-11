@@ -2,6 +2,10 @@
 
 MindLens is a CEIT 490 application for learning psychological concepts through conversation and reflecting on everyday situations. It is designed for students, educators, and learners who want to explore how different perspectives frame the same experience. Its scope is psychological literacy and self-reflection. Clinical diagnosis, treatment, and psychotherapy are outside that scope.
 
+## Interface preview
+
+![MindLens home screen with Freud, Jung, and Rogers perspective cards, a comparison button, and the chat panel](docs/images/mindlens-interface.png)
+
 ## Features
 
 | Perspective | Typical focus |
